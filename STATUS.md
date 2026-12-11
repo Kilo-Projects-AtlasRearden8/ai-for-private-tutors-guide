@@ -46,7 +46,7 @@ npm test
 
 ## Verification results
 
-- `npm test` / `node --test`: all tests pass (verified before commit)
+- `npm test` / `node --test`: all 7 tests pass (re-verified)
 - All internal links across HTML files resolve to existing files
 - README.md contains a Usage section with copy-paste commands
 - LICENSE contains the exact line "Copyright (c) 2026 Asdale Dynamics, LLC"

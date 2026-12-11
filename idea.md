@@ -1,0 +1,6 @@
+Problem: Private tutors (e.g., a piano tutor with 12 weekly students) spend 10-15 minutes after every session hand-writing lesson notes, progress reports, parent emails, and practice worksheets — for one tutor that is 2-3 hours of unpaid paperwork every week.
+Who: Solo private tutors (music, academic subjects, test prep) who run their own small studios and are not technical.
+Today: They write everything by hand after sessions using blank notebooks or generic Word docs, which is slow, inconsistent, eats into paid teaching time, and risks accidentally putting student names or school details in notes.
+Alternatives: (1) Generic AI chatbots like ChatGPT — can draft text but give no beginner step-by-step guide, no privacy rule reminders, and no printable lesson-note template; (2) general templates on Notion/Google Docs — not AI-assisted, no privacy safeguards, and no worksheet generator built in.
+Why this wins: A free-AI beginner manual plus a local-first static HTML site with step-by-step printable templates (lesson notes, progress report, parent email, practice worksheet) and a hard privacy rule — no student names or school details — written in plain English for non-technical tutors.
+VERDICT: BUILD

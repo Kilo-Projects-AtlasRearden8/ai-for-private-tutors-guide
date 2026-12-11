@@ -1,0 +1,13 @@
+{
+  "name": "ai-for-private-tutors-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual and printable templates for private tutors writing lesson notes, progress reports, parent emails, and practice worksheets with free AI. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
